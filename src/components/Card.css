@@ -1,0 +1,44 @@
+/* basic card styling */
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: #fff;
+  margin: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.card-description {
+  margin-bottom: 0.75rem;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.card-price {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.card-category {
+  font-size: 0.8rem;
+  color: #888;
+}
